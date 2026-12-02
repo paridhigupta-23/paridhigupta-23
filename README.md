@@ -87,7 +87,7 @@ A responsive pixel-art game featuring character interactions, game statistics, u
 
 <img height="165" src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api/top-langs/?username=paridhigupta-23&layout=compact&hide_border=true&bg_color=0D1117&title_color=D98B78&text_color=C9C3C1" alt="Most used programming languages" />
 
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=paridhigupta-23&bg_color=0D1117&color=C9C3C1&line=D98B78&point=CDA0A0&area=true&area_color=402D31&hide_border=true" alt="GitHub contribution activity graph" />
+<img width="95%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=paridhigupta-23&theme=solarized_dark" alt="GitHub contribution activity graph" />
 
 </div>
 
