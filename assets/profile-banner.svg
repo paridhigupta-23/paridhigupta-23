@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#10172D"/><stop offset=".55" stop-color="#171B3B"/><stop offset="1" stop-color="#20204A"/></linearGradient>
+  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#65D6FF"/><stop offset=".52" stop-color="#9B8CFF"/><stop offset="1" stop-color="#E2A6FF"/></linearGradient>
+  <radialGradient id="glow"><stop stop-color="#7C6CFF" stop-opacity=".34"/><stop offset="1" stop-color="#7C6CFF" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1200" height="300" rx="24" fill="url(#bg)"/>
+<circle cx="1000" cy="80" r="250" fill="url(#glow)"/>
+<circle cx="1080" cy="260" r="180" fill="url(#glow)"/>
+<path d="M0 244 C250 190 370 300 650 220 S1000 150 1200 205" fill="none" stroke="#8C85FF" stroke-opacity=".22" stroke-width="2"/>
+<path d="M0 265 C280 205 430 320 720 240 S1020 185 1200 225" fill="none" stroke="#65D6FF" stroke-opacity=".18" stroke-width="2"/>
+<text x="76" y="112" fill="#F4F3FF" font-family="Arial,Helvetica,sans-serif" font-size="22" letter-spacing="7">HELLO, I'M</text>
+<text x="72" y="184" fill="#FFFFFF" font-family="Arial,Helvetica,sans-serif" font-size="62" font-weight="700" letter-spacing="1">PARIDHI GUPTA</text>
+<rect x="76" y="211" width="270" height="4" rx="2" fill="url(#accent)"/>
+<text x="76" y="252" fill="#C8C9E8" font-family="Arial,Helvetica,sans-serif" font-size="20" letter-spacing="2">ECE STUDENT  •  SOFTWARE DEVELOPER  •  BUILDER</text>
+<g fill="none" stroke="url(#accent)" stroke-width="2" opacity=".8">
+<circle cx="1030" cy="130" r="66"/><circle cx="1030" cy="130" r="92" stroke-opacity=".35"/><path d="M1030 38V222M938 130H1122M965 65L1095 195M1095 65L965 195" stroke-opacity=".35"/>
+</g>
+<circle cx="1030" cy="130" r="9" fill="#A99BFF"/>
+</svg>
