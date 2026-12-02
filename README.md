@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/profile-banner.svg?v=3" width="100%" alt="Paridhi Gupta — Engineering and Software Development" />
+<img src="./assets/profile-banner.svg?v=4" width="100%" alt="Paridhi Gupta — Engineering and Software Development" />
 
 [LinkedIn](https://www.linkedin.com/in/paridhi-gupta-2323230u5/) &nbsp; · &nbsp; [GitHub](https://github.com/paridhigupta-23) &nbsp; · &nbsp; [Projects](https://github.com/paridhigupta-23?tab=repositories)
 
