@@ -1,34 +1,27 @@
 <div align="center">
 
-# Paridhi Gupta
+<img src="./assets/profile-banner.svg" width="100%" alt="Paridhi Gupta — Electronics and Communication Engineering and Software Development" />
 
-<img src="./assets/accent-line.svg" width="180" alt="" />
-
-**B.Tech Student | Electronics and Communication Engineering | Software Developer**
-
-Interested in software engineering, full-stack development, intelligent systems, and the integration of software with hardware.
-
-[LinkedIn](https://www.linkedin.com/in/paridhi-gupta-2323230u5/) · [GitHub](https://github.com/paridhigupta-23) · [Repositories](https://github.com/paridhigupta-23?tab=repositories)
+[LinkedIn](https://www.linkedin.com/in/paridhi-gupta-2323230u5/) &nbsp; · &nbsp; [GitHub](https://github.com/paridhigupta-23) &nbsp; · &nbsp; [Projects](https://github.com/paridhigupta-23?tab=repositories)
 
 </div>
 
 ---
 
-## About
+## Profile
 
-I am an Electronics and Communication Engineering undergraduate with an interest in software development and problem-solving. I work on projects that combine application development, backend engineering, data-driven approaches, and hardware-software integration.
+I am an Electronics and Communication Engineering undergraduate focused on software development and practical engineering. My interests include full-stack applications, backend systems, intelligent software, and hardware-software integration.
 
-I am focused on strengthening my programming fundamentals, developing practical engineering skills, and building applications that address clearly defined problems.
+I enjoy translating ideas into working applications, learning new technologies through implementation, and strengthening the fundamentals behind reliable software.
 
 ## Technical Skills
 
-**Programming Languages:** C, C++, Java, Python, JavaScript
-
-**Web Development:** HTML, CSS, React, Vite, Node.js, Express
-
-**Databases:** PostgreSQL, MySQL, SQLite
-
-**Tools and Platforms:** Git, GitHub, Arduino
+| Category | Technologies |
+|---|---|
+| **Programming** | C, C++, Java, Python, JavaScript |
+| **Web Development** | HTML, CSS, React, Vite, Node.js, Express |
+| **Databases** | PostgreSQL, MySQL, SQLite |
+| **Tools & Platforms** | Git, GitHub, Arduino |
 
 ## Selected Projects
 
@@ -36,9 +29,9 @@ I am focused on strengthening my programming fundamentals, developing practical 
 
 **AI-powered quantitative research and paper-trading platform**
 
-A full-stack platform for exploring market data, quantitative analysis, machine-learning-based insights, and simulated trading. The project uses historical NIFTY 50 data and includes investor, broker, and practice-trading experiences.
+A full-stack platform for market-data exploration, quantitative analysis, machine-learning-based insights, and simulated trading. Uses historical NIFTY 50 data and supports investor, broker, and practice-trading experiences.
 
-**Technologies:** React, TypeScript, Node.js, SQLite, Machine Learning
+*React · TypeScript · Node.js · SQLite · Machine Learning*
 
 [Live application](https://bullseye-ai-m38y.vercel.app/)
 
@@ -46,17 +39,17 @@ A full-stack platform for exploring market data, quantitative analysis, machine-
 
 **AI-assisted knee rehabilitation monitoring**
 
-A project exploring the use of computer vision, machine learning, and sensor-based movement monitoring in knee rehabilitation.
+Explores computer vision, machine learning, and sensor-based movement monitoring for knee rehabilitation.
 
-**Technologies:** Python, Computer Vision, PyTorch, ESP32
+*Python · Computer Vision · PyTorch · ESP32*
 
 ### SensorGrid-3
 
 **Sensor monitoring and backend services**
 
-A backend application for managing device information and sensor readings through REST APIs, with PostgreSQL as the data store.
+A backend application for managing device information and sensor readings through REST APIs, using PostgreSQL for data storage.
 
-**Technologies:** Node.js, Express, PostgreSQL, REST APIs
+*Node.js · Express · PostgreSQL · REST APIs*
 
 ### Battle Game Arena
 
@@ -64,7 +57,7 @@ A backend application for managing device information and sensor readings throug
 
 A React-based application that presents programming concepts through interactive experiences and visual representations.
 
-**Technologies:** React, JavaScript, Vite
+*React · JavaScript · Vite*
 
 ### [Spidy](https://github.com/paridhigupta-23/spidy)
 
@@ -72,9 +65,9 @@ A React-based application that presents programming concepts through interactive
 
 A responsive pixel-art game featuring character interactions, game statistics, unlockable decorations, and a mini-game.
 
-**Technologies:** HTML, CSS, JavaScript
+*HTML · CSS · JavaScript*
 
-[View all repositories](https://github.com/paridhigupta-23?tab=repositories)
+[Explore all repositories](https://github.com/paridhigupta-23?tab=repositories)
 
 ## Areas of Interest
 
@@ -84,14 +77,14 @@ A responsive pixel-art game featuring character interactions, game statistics, u
 - Backend systems and database design
 - Embedded systems and hardware-software integration
 
-## Currently
+## Current Focus
 
-Continuing to develop my software engineering fundamentals through coursework, independent learning, and project-based practice.
+Developing stronger software engineering fundamentals through coursework, independent learning, and project-based practice.
 
 ---
 
 <div align="center">
 
-**Paridhi Gupta**
+[LinkedIn](https://www.linkedin.com/in/paridhigupta-2323230u5/) &nbsp; · &nbsp; [GitHub](https://github.com/paridhigupta-23)
 
 </div>
