@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/profile-banner.svg" width="100%" alt="Paridhi Gupta — Engineering and Software Development" />
+<img src="./assets/profile-banner.svg?v=3" width="100%" alt="Paridhi Gupta — Engineering and Software Development" />
 
 [LinkedIn](https://www.linkedin.com/in/paridhi-gupta-2323230u5/) &nbsp; · &nbsp; [GitHub](https://github.com/paridhigupta-23) &nbsp; · &nbsp; [Projects](https://github.com/paridhigupta-23?tab=repositories)
 
@@ -81,13 +81,7 @@ A responsive pixel-art game featuring character interactions, game statistics, u
 
 <div align="center">
 
-<img height="165" src="https://streak-stats.demolab.com?user=paridhigupta-23&theme=dark&hide_border=true&background=0D1117&ring=D98B78&fire=D98B78&currStreakLabel=CDA0A0&sideLabels=C9A7A1&dates=9A9291" alt="GitHub contribution streak and totals" />
-
-<img height="165" src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api?username=paridhigupta-23&show_icons=true&hide_border=true&bg_color=0D1117&title_color=D98B78&text_color=C9C3C1&icon_color=D98B78&rank_icon=github" alt="GitHub statistics" />
-
-<img height="165" src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api/top-langs/?username=paridhigupta-23&layout=compact&hide_border=true&bg_color=0D1117&title_color=D98B78&text_color=C9C3C1" alt="Most used programming languages" />
-
-<img width="95%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=paridhigupta-23&theme=solarized_dark" alt="GitHub contribution activity graph" />
+[<img width="95%" src="https://gitshine.com/card/paridhigupta-23?theme=catppuccin" alt="GitHub contributions, current and longest streaks, stars, and most-used programming languages" />](https://gitshine.com/stats/paridhigupta-23)
 
 </div>
 
