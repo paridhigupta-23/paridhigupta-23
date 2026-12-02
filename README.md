@@ -2,6 +2,8 @@
 
 # Paridhi Gupta
 
+<img src="./assets/accent-line.svg" width="180" alt="" />
+
 **B.Tech Student | Electronics and Communication Engineering | Software Developer**
 
 Interested in software engineering, full-stack development, intelligent systems, and the integration of software with hardware.
@@ -31,6 +33,7 @@ I am focused on strengthening my programming fundamentals, developing practical 
 ## Selected Projects
 
 ### [BULLSEYE AI](https://github.com/paridhigupta-23/BULLSEYE-AI)
+
 **AI-powered quantitative research and paper-trading platform**
 
 A full-stack platform for exploring market data, quantitative analysis, machine-learning-based insights, and simulated trading. The project uses historical NIFTY 50 data and includes investor, broker, and practice-trading experiences.
@@ -40,6 +43,7 @@ A full-stack platform for exploring market data, quantitative analysis, machine-
 [Live application](https://bullseye-ai-m38y.vercel.app/)
 
 ### [IASYN AI](https://github.com/vanshikaa0414/IASYN_AI)
+
 **AI-assisted knee rehabilitation monitoring**
 
 A project exploring the use of computer vision, machine learning, and sensor-based movement monitoring in knee rehabilitation.
@@ -47,6 +51,7 @@ A project exploring the use of computer vision, machine learning, and sensor-bas
 **Technologies:** Python, Computer Vision, PyTorch, ESP32
 
 ### SensorGrid-3
+
 **Sensor monitoring and backend services**
 
 A backend application for managing device information and sensor readings through REST APIs, with PostgreSQL as the data store.
@@ -54,6 +59,7 @@ A backend application for managing device information and sensor readings throug
 **Technologies:** Node.js, Express, PostgreSQL, REST APIs
 
 ### Battle Game Arena
+
 **Interactive algorithm visualisation**
 
 A React-based application that presents programming concepts through interactive experiences and visual representations.
@@ -61,6 +67,7 @@ A React-based application that presents programming concepts through interactive
 **Technologies:** React, JavaScript, Vite
 
 ### [Spidy](https://github.com/paridhigupta-23/spidy)
+
 **Browser-based virtual pet game**
 
 A responsive pixel-art game featuring character interactions, game statistics, unlockable decorations, and a mini-game.
@@ -85,7 +92,6 @@ Continuing to develop my software engineering fundamentals through coursework, i
 
 <div align="center">
 
-**Paridhi Gupta**  
-Hyderabad, India
+**Paridhi Gupta**
 
 </div>
