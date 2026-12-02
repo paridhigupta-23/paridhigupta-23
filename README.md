@@ -12,7 +12,7 @@
 
 I am an Electronics and Communication Engineering undergraduate focused on software development and practical engineering. My interests include full-stack applications, backend systems, intelligent software, and hardware-software integration.
 
-I enjoy translating ideas into working applications, learning new technologies through implementation, and strengthening the fundamentals behind reliable software.
+I enjoy translating ideas into working applications, learning technologies through implementation, and strengthening the engineering fundamentals behind reliable software.
 
 ## Technical Skills
 
@@ -77,6 +77,20 @@ A responsive pixel-art game featuring character interactions, game statistics, u
 - Backend systems and database design
 - Embedded systems and hardware-software integration
 
+## GitHub Statistics
+
+<div align="center">
+
+<img height="165" src="https://streak-stats.demolab.com?user=paridhigupta-23&theme=dark&hide_border=true&background=0D1117&ring=55C7B3&fire=55C7B3&currStreakLabel=8ADBCB&sideLabels=9DB7B2&dates=829A96" alt="GitHub contribution streak and totals" />
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=paridhigupta-23&show_icons=true&hide_border=true&bg_color=0D1117&title_color=8ADBCB&text_color=C0D0CD&icon_color=55C7B3&rank_icon=github" alt="GitHub statistics" />
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=paridhigupta-23&layout=compact&hide_border=true&bg_color=0D1117&title_color=8ADBCB&text_color=C0D0CD" alt="Most used programming languages" />
+
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=paridhigupta-23&bg_color=0D1117&color=C0D0CD&line=55C7B3&point=8ADBCB&area=true&area_color=1D4545&hide_border=true" alt="GitHub contribution activity graph" />
+
+</div>
+
 ## Current Focus
 
 Developing stronger software engineering fundamentals through coursework, independent learning, and project-based practice.
@@ -85,6 +99,6 @@ Developing stronger software engineering fundamentals through coursework, indepe
 
 <div align="center">
 
-[LinkedIn](https://www.linkedin.com/in/paridhigupta-2323230u5/) &nbsp; · &nbsp; [GitHub](https://github.com/paridhigupta-23)
+[LinkedIn](https://www.linkedin.com/in/paridhi-gupta-2323230u5/) &nbsp; · &nbsp; [GitHub](https://github.com/paridhigupta-23)
 
 </div>
