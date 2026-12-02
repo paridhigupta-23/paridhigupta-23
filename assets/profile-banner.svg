@@ -1,16 +1,22 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320">
 <defs>
- <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#111827"/><stop offset="1" stop-color="#25234B"/></linearGradient>
- <linearGradient id="violet" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#7771E8"/><stop offset="1" stop-color="#A69BFF"/></linearGradient>
- <radialGradient id="glow"><stop stop-color="#8B80FF" stop-opacity=".32"/><stop offset="1" stop-color="#8B80FF" stop-opacity="0"/></radialGradient>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101820"/><stop offset="1" stop-color="#172B32"/></linearGradient>
+ <linearGradient id="teal" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#55C7B3"/><stop offset="1" stop-color="#8ADBCB"/></linearGradient>
+ <radialGradient id="glow"><stop stop-color="#55C7B3" stop-opacity=".23"/><stop offset="1" stop-color="#55C7B3" stop-opacity="0"/></radialGradient>
 </defs>
-<rect width="1200" height="330" rx="22" fill="url(#bg)"/>
-<circle cx="1000" cy="120" r="250" fill="url(#glow)"/>
-<g fill="none" stroke="#8B80FF" stroke-opacity=".25"><path d="M780 0V330M860 0V330M940 0V330M1020 0V330M1100 0V330M740 65H1200M740 145H1200M740 225H1200"/><circle cx="980" cy="145" r="82" stroke-width="2"/><circle cx="980" cy="145" r="112"/><path d="M980 33V257M868 145H1092"/></g>
-<rect x="78" y="70" width="7" height="165" rx="3.5" fill="url(#violet)"/>
-<text x="112" y="112" font-family="Arial,Helvetica,sans-serif" font-size="18" letter-spacing="5" fill="#B9B5FF">PORTFOLIO  /  SOFTWARE &amp; ENGINEERING</text>
-<text x="108" y="181" font-family="Arial,Helvetica,sans-serif" font-size="58" font-weight="700" fill="#FFFFFF">PARIDHI GUPTA</text>
-<text x="112" y="222" font-family="Arial,Helvetica,sans-serif" font-size="21" fill="#D4D3E8">Electronics &amp; Communication Engineering  ·  Software Development</text>
-<rect x="112" y="258" width="240" height="4" rx="2" fill="url(#violet)"/>
-<text x="112" y="292" font-family="Arial,Helvetica,sans-serif" font-size="14" letter-spacing="3" fill="#A9A6C8">BUILDING  •  LEARNING  •  ENGINEERING</text>
+<rect width="1200" height="320" rx="20" fill="url(#bg)"/>
+<circle cx="1000" cy="145" r="260" fill="url(#glow)"/>
+<g fill="none" stroke="#69C9B8" stroke-opacity=".28" stroke-width="2">
+ <path d="M760 0V320M840 0V320M920 0V320M1000 0V320M1080 0V320M1160 0V320"/>
+ <path d="M720 55H1200M720 135H1200M720 215H1200M720 295H1200"/>
+ <circle cx="990" cy="155" r="86"/><circle cx="990" cy="155" r="118"/>
+ <path d="M990 37V273M872 155H1108M907 72L1073 238M1073 72L907 238"/>
+ <circle cx="990" cy="155" r="10" fill="#69C9B8" stroke="none"/>
+</g>
+<rect x="76" y="70" width="5" height="160" rx="2.5" fill="url(#teal)"/>
+<text x="108" y="105" font-family="Arial,Helvetica,sans-serif" font-size="17" letter-spacing="4" fill="#83CFC2">ENGINEERING  /  SOFTWARE DEVELOPMENT</text>
+<text x="104" y="176" font-family="Arial,Helvetica,sans-serif" font-size="58" font-weight="700" fill="#F1F5F4">PARIDHI GUPTA</text>
+<text x="108" y="218" font-family="Arial,Helvetica,sans-serif" font-size="21" fill="#C0D0CD">Electronics &amp; Communication Engineering  ·  Software Development</text>
+<rect x="108" y="253" width="210" height="4" rx="2" fill="url(#teal)"/>
+<text x="108" y="286" font-family="Arial,Helvetica,sans-serif" font-size="14" letter-spacing="3" fill="#9DB7B2">FULL-STACK  •  AI SYSTEMS  •  EMBEDDED TECHNOLOGY</text>
 </svg>
