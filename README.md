@@ -77,15 +77,6 @@ A responsive pixel-art game featuring character interactions, game statistics, u
 - Backend systems and database design
 - Embedded systems and hardware-software integration
 
-## GitHub Statistics
-
-<div align="center">
-
-[<img width="95%" src="https://gitshine.com/card/paridhigupta-23?theme=catppuccin" alt="GitHub contributions, current and longest streaks, stars, and most-used programming languages" />](https://gitshine.com/stats/paridhigupta-23)
-
-[![paridhigupta-23's GitHub badges](https://gitshine.com/badges/paridhigupta-23)](https://gitshine.com/stats/paridhigupta-23#badges)
-
-</div>
 
 ## Current Focus
 
