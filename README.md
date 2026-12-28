@@ -23,6 +23,21 @@ I enjoy translating ideas into working applications, learning technologies throu
 | **Databases** | PostgreSQL, MySQL, SQLite |
 | **Tools & Platforms** | Git, GitHub, Arduino |
 
+## GitHub Activity
+
+<p align="center">
+  <a href="https://git.io/streak-stats">
+    <img height="175" src="https://streak-stats.demolab.com?user=paridhigupta-23&theme=dark&hide_border=true&background=171316&ring=D66F8B&fire=F0A0B2&currStreakLabel=F0A0B2&sideLabels=E1D0D5&currStreakNum=FFF3F5&sideNums=FFF3F5&dates=C9AAB2" alt="GitHub contribution streak, including current and longest streak" />
+  </a>
+  <a href="https://github.com/paridhigupta-23">
+    <img height="175" src="https://github-readme-stats.vercel.app/api?username=paridhigupta-23&show_icons=true&include_all_commits=true&hide_border=true&bg_color=171316&title_color=F0A0B2&text_color=E1D0D5&icon_color=D66F8B&ring_color=D66F8B" alt="GitHub contribution and repository statistics" />
+  </a>
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=paridhigupta-23&bg_color=171316&color=E1D0D5&line=D66F8B&point=F0A0B2&area=true&hide_border=true&radius=8" width="100%" alt="GitHub yearly contribution activity graph" />
+</p>
+
 ## Selected Projects
 
 ### [BULLSEYE AI](https://github.com/paridhigupta-23/BULLSEYE-AI)
